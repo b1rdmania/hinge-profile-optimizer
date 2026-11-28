@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Grok Bot install: paste the repo URL into a Grok Bot chat. `AGENTS.md` tells the installing agent which folder to copy. Grok Build uses the Claude Code install.
+
 ## 1.2.1 — 2026-09-01
 
 - Use the supported OpenAI plugin category `Entertainment` instead of the unsupported `Lifestyle` value.
