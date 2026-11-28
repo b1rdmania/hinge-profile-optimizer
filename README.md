@@ -1,4 +1,4 @@
-# Hinge Profile Optimizer for Claude Code, Codex, and ChatGPT
+# Hinge Profile Optimizer for Claude Code, Codex, ChatGPT and Grok Bot
 
 **A research-backed Agent Skill for rebuilding a Hinge profile in about 45 minutes**
 
@@ -111,6 +111,20 @@ claude --plugin-dir ./hinge-profile-optimizer
 ```
 
 Existing personal-skill installations that point at the repository root continue to work.
+
+### Grok Bot
+
+Paste this into a Grok Bot conversation:
+
+```
+Install the skill from https://github.com/b1rdmania/hinge-profile-optimizer. Read the repo's AGENTS.md for instructions.
+```
+
+Check it under Settings > Plugins > Yours.
+
+### Grok Build
+
+Grok Build reads Claude Code plugins and skills, so the Claude Code install works there too.
 
 ### Claude Desktop or Claude.ai
 
